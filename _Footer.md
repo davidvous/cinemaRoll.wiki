@@ -61,4 +61,7 @@
  - Other users can see the reviews
 
 
-### 5. Users can search movies
+### 5. Search
+
+- Users can search books by:
+  - Title
