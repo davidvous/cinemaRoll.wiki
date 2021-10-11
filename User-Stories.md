@@ -21,3 +21,8 @@
     - When I am on a `/movie/:id` page:
       - I can press the `edit review` button to change my movie review
         - So that others can see my up-to-date thoughts on the movie
+
+- As a logged in user, I want to be able to see other user's profiles
+    - When I reading user reviews for a book
+      - I can press on user name and see the list of reviews that this user has left
+        - So that I can see what else this user has written
