@@ -16,3 +16,8 @@
     - When I am on a `/movie/:id` page:
       - I can press the `add review` button to add a movie review to the page via a form
         - So that others can see and celebrate my thoughts on the given movie
+
+- As a logged in user, I want to be able to edit my previous reviews on the movie page
+    - When I am on a `/movie/:id` page:
+      - I can press the `edit review` button to change my movie review
+        - So that others can see my up-to-date thoughts on the movie
