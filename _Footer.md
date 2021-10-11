@@ -61,6 +61,4 @@
  - Other users can see the reviews
 
 
-### 5. BONUS
-
- - Users can search movies
+### 5. Users can search movies
