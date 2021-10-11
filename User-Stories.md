@@ -11,3 +11,8 @@
    - When I am on a `/movie/:id` page:
      - I can press on the `add to list` button to add a movie to one of 3 predefined lists
        - So that I can view these movies later
+
+- As a logged in user, I want to be able to leave reviews on the movie page
+    - When I am on a `/movie/:id` page:
+      - I can press the `add review` button to add a movie review to the page via a form
+        - So that others can see and celebrate my thoughts on the given movie
