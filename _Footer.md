@@ -59,3 +59,8 @@
 
  - Users can add reviews & scores on the movie's page
  - Other users can see the reviews
+
+
+### 5. BONUS
+
+ - Users can search movies
