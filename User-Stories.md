@@ -47,6 +47,21 @@
       - [ ] needs to have search button with a magnifying glass picture
       - [ ] needs to have `eventListers` (or `form` functionality) to trigger the actual logic
    - [ ] Once you submit your search, you will be redirected to a page with the query and the results 
+   - [ ] Fuzzy search ?
+
+ - As any type of user, I want to be able to navigate to pages with the sub-genres of movies from the home page.
+   - [ ] Needs to have a div that houses all the anchors for the generes
+      - [ ] The genres are gonna be grouped in a grid/flex layoout
+      - [ ] Each sub-grid div is gonna have the anchors
+         - [ ] Anchors are gonna be `ul` lists where each anchor is an `li` element
+         - [ ] Once you click on a link, it should take you to the corresponding genre list
+
+ - As any of type of user, I want to be able to see the footer so I can read useful information
+   - [ ] We need to have our names and github links
+
+
+
+### Interacting with Genre Lists
 
 
 ### Interacting with My Movies lists
