@@ -1,13 +1,30 @@
-### Sing-In
+
 
 
 ### Sign-Up
+ - As any type of user, I want to see the sign-in / sign-up button prominently displayed on the top of the page
+
+
+### Sing-In
+  - As any type of user, I want to see the sign-in / sign-up button prominently displayed on the top of the page
+  - When I click on the sign-in button, I want to be able to log in, so I can use the website
+    - [ ] Renders log-in form on top of current page without reloading
+    - [ ] The form has:
+       - [ ] `email` and `password` fields
+       - [ ] `submit` button
+       - [ ] Use `post` method with action of `/login`
+    - [ ] Once signed in, redirected to home page as logged-in user
+    - [ ] Clear error validation with pre-filled `email` field
 
 
 ### Sign-Out
+ - As a logged-in f user, I want to see the sign-out button prominently displayed on the top of the page
+
 
 
 ### Interacting with the Home page
+
+ - As any type of user, I want to see the sign-in / sign-up button prominently displayed on the top of the page
 
  - As any type of user, I want to be able to see the list of top 10 rated movies.
    - [ ] Click on an individual movie, and be redirected to the page of that movie 
@@ -15,6 +32,7 @@
    - [ ] Hover on a movie poster to highlight the poster
 
  - As any type of user, I want to be able to sort/search/browse movies from the home page.
+   - [ ] 
 
 
 ### Interacting with My Movies lists
