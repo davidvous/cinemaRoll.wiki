@@ -63,6 +63,13 @@
 
 ### Interacting with Genre Lists
 
+ - As any of type of user, I want to see the top movies of the genre, so I can see the what they are.
+   - [ ] A div at the top with the description of the genre
+   - [ ] A grid of movies posters
+   - [ ] (stretch goal) when you mouse over a movie, a "modal"(???) shows up with movie information
+      - [ ] need to decide what it's gonna show (title, rating, etc)
+   - [ ] Pagination or infinit scrolling
+
 
 ### Interacting with My Movies lists
 
