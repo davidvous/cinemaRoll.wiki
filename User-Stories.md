@@ -2,7 +2,7 @@
  - As any type of user, I want to see the sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
  - When I click on the button, I want a form displayed that will allow me to create an account with the website, so I can use it.
-   - [x] Renders log-in form on top of current page without reloading
+   - [ ] Renders log-in form on top of current page without reloading
    - [ ] The form has:
       - [ ] `email` and `password` and `confirmPassword` fields
       - [ ] `submit` button
@@ -23,7 +23,7 @@
 
 
 ### Sign-Out
- - As a logged-in user, I want to see the sign-out button prominently displayed on the top of the page
+ - As a logged-in user, I want to see the `sign-out` button prominently displayed on the top of the page
    - [ ] Sign-out button replaces the two sign-in and sign-up buttons in the nav bar
    - [ ] When you click on itL
       - [ ] it should terminate your sessions
@@ -38,11 +38,15 @@
 
  - As any type of user, I want to be able to see the list of top 10 rated movies.
    - [ ] Click on an individual movie, and be redirected to the page of that movie 
-   - [ ] Festive posters for each movie
+   - [ ] Festive posters / artwork for each movie
    - [ ] Hover on a movie poster to highlight the poster
 
- - As any type of user, I want to be able to sort/search/browse movies from the home page.
-   - [ ] 
+ - As any type of user, I want to be able to search movies from the home page so that I can find the movies I like.
+   - [ ] User can type search terms into the `text field` and press enter
+      - [ ] needs to have a `text input field`
+      - [ ] needs to have search button with a magnifying glass picture
+      - [ ] needs to have `eventListers` (or `form` functionality) to trigger the actual logic
+   - [ ] Once you submit your search, you will be redirected to a page with the query and the results 
 
 
 ### Interacting with My Movies lists
