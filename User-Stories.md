@@ -2,7 +2,7 @@
  - As any type of user, I want to see the sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
  - When I click on the button, I want a form displayed that will allow me to create an account with the website, so I can use it.
-   - [ ] Renders log-in form on top of current page without reloading
+   - [x] Renders log-in form on top of current page without reloading
    - [ ] The form has:
       - [ ] `email` and `password` and `confirmPassword` fields
       - [ ] `submit` button
