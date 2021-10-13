@@ -1,6 +1,4 @@
-# User Stories
-
-## Interacting with the movie's page
+### Interacting with the movie's page
 
 - As any type of user, I want to be able to view the movie details page
   - When I am on a `/movie/:id` page:
