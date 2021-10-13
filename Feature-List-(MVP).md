@@ -1,6 +1,3 @@
-# MVP Feature List
-
-
 ### 1. User account creation & user interactions
  - Users can
    - Sign up for a new account
