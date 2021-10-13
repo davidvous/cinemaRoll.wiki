@@ -1,3 +1,30 @@
+### Sing-In
+
+
+### Sign-Up
+
+
+### Sign-Out
+
+
+### Interacting with the Home page
+
+
+### Interacting with My Movies lists
+
+
+### Interacting with Browse / Filters
+
+
+### Interacting with Search Bar
+
+
+### Interacting with the Profile Page // User details
+
+
+### Interacting with List of Movies
+
+
 ### Interacting with the movie's page
 
 - As any type of user, I want to be able to view the movie details page
