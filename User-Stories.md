@@ -9,6 +9,13 @@
 
 ### Interacting with the Home page
 
+ - As any type of user, I want to be able to see the list of top 10 rated movies.
+   - [ ] Click on an individual movie, and be redirected to the page of that movie 
+   - [ ] Festive posters for each movie
+   - [ ] Hover on a movie poster to highlight the poster
+
+ - As any type of user, I want to be able to sort/search/browse movies from the home page.
+
 
 ### Interacting with My Movies lists
 
