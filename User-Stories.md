@@ -59,8 +59,6 @@
  - As any of type of user, I want to be able to see the footer so I can read useful information
    - [ ] We need to have our names and github links
 
-
-
 ### Interacting with Genre Lists
 
  - As any of type of user, I want to see the top movies of the genre, so I can see the what they are.
@@ -73,18 +71,16 @@
 
 ### Interacting with My Movies lists
 
-
-### Interacting with Browse / Filters
-
+ - Only as a logged-in user, I want to see the lists of movies.
+   - [ ] There are three pre-defined lists: All, Currently Seeing, Want to See
+   - [ ] I can also add new custom lists.
+   - [ ] I can edit/delete existing custom lists.
+   - [ ] I can add/edit movies to any of these lists (pre-defined or custom).
 
 ### Interacting with Search Bar
-
-
-### Interacting with the Profile Page // User details
-
-
-### Interacting with List of Movies
-
+ - As a logged-in user, I want to be able to enter the title of a movie and be provided a list of closest match movies.
+   - [ ] There is a form with a submit button
+   - [ ] Once the form is submitted, I am redirected to another page with the results of the search.
 
 ### Interacting with the movie's page
 
