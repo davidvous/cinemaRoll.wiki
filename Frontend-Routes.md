@@ -2,6 +2,7 @@
  ## /login
   - Log in page 
      - This page display a log in form
+        * GET /login
         * POST /login
  ## /signup
   - Sign up page
