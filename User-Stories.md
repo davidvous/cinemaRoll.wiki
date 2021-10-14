@@ -9,7 +9,7 @@
       - [ ] Use `post` method with action of `/signup`
    - [ ] Once user is signed-up, redirect them to the homepage with signed-in credential
 
-### Sing-In
+### Sign-In
   - As any type of user, I want to see the sign-in / sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
   - When I click on the sign-in button, I want to be able to log in, so I can use the website
