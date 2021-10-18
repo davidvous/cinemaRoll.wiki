@@ -24,11 +24,11 @@
 
 ### Log-Out
  - As a logged-in user, I want to see the `log-out` button prominently displayed on the top of the page
-   - [ ] Sign-out button replaces the two sign-in and sign-up buttons in the nav bar
+   - [ ] Log-out button replaces the two log-in and sign-up buttons in the nav bar
    - [ ] When you click on it
       - [ ] it should terminate your sessions
-      - [ ] it should provide a clear message that you have been signed-out ("alert" "modals"??)
-      - [ ] redirect to the home page ?
+      - [ ] it should provide a clear message that you have been signed-out
+      - [ ] redirect to the home page
 
 
 
