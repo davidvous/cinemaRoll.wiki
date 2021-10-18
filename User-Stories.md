@@ -1,8 +1,8 @@
 ### Sign-Up
- - As any type of user, I want to see the sign-up button prominently displayed on the top of the page
+ - As a logged out user, I want to see the sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
  - When I click on the button, I want a form displayed that will allow me to create an account with the website, so I can use it.
-   - [ ] Renders log-in form on top of current page without reloading
+   - [ ] Renders sign-up form
    - [ ] The form has:
       - [ ] `email` and `password` and `confirmPassword` fields
       - [ ] `submit` button
@@ -13,7 +13,7 @@
   - As any type of user, I want to see the log-in / sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
   - When I click on the sign-in button, I want to be able to log in, so I can use the website
-    - [ ] Renders log-in form on top of current page without reloading
+    - [ ] Renders log-in form
     - [ ] The form has:
        - [ ] `email` and `password` fields
        - [ ] `submit` button
