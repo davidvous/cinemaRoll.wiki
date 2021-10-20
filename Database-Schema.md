@@ -4,4 +4,4 @@
 |<table><tr><th>Genres</th><th></th></tr><tr><td>**id**</td><td>**int**</td></tr><tr><td>name</td><td>varchar(75)</td></tr></table>|<table><tr><th>UserMovieRating</th><th></th></tr><tr><td>**id**</td><td>**int**</td></tr><tr><td>movieId</td><td>int</td></tr><tr><td>userId</td><td>int</td></tr><tr><td>rating</td><td>int</td></tr></table>|<table><tr><th>MovieLists</th><th></th></tr><tr><td>**id**</td><td>**int**</td></tr><tr><td>name</td><td>varchar(50)</td></tr><tr><td>userId</td><td>int</td></tr></table>|
 |<table><tr><th>ListToMoviesJoinTable</th><th></th></tr><tr><td>**id**</td><td>**int**</td></tr><tr><td>movieId</td><td>int</td></tr><tr><td>movieListId</td><td>int</td></tr></table>|<table><tr><th>ListToMoviesJoinTable</th><th></th></tr><tr><td>**id**</td><td>**int**</td></tr><tr><td>movieId</td><td>int</td></tr><tr><td>genreId</td><td>int</td></tr></table>|
 
-![](https://i.imgur.com/LHNv7sd.jpeg)
+![](https://i.imgur.com/YUOXeAP.png)
